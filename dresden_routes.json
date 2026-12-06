@@ -32,6 +32,18 @@
     "short_name": "78"
   },
   {
+    "route_id": "de:vvo:21-79_3",
+    "short_name": "79"
+  },
+  {
+    "route_id": "de:vvo:21-583_715",
+    "short_name": "alita 83"
+  },
+  {
+    "route_id": "de:vvo:21-570_715",
+    "short_name": "alita 70"
+  },
+  {
     "route_id": "de:vvo:21-65_3",
     "short_name": "65"
   },
@@ -42,14 +54,6 @@
   {
     "route_id": "de:vvo:21-508_715",
     "short_name": "alita 8"
-  },
-  {
-    "route_id": "de:vvo:21-79_3",
-    "short_name": "79"
-  },
-  {
-    "route_id": "de:vvo:21-583_715",
-    "short_name": "alita 83"
   },
   {
     "route_id": "de:vvo:21-85_3",
@@ -134,10 +138,6 @@
   {
     "route_id": "de:vvo:11-10:EV10_3",
     "short_name": "EV 10"
-  },
-  {
-    "route_id": "de:vvo:21-570_715",
-    "short_name": "alita 70"
   },
   {
     "route_id": "de:vvo:21-576_715",
